@@ -1,0 +1,233 @@
+/* Reset CSS */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  
+}
+
+
+
+#main{
+    width: 100%;
+    height: 100%;
+    background: white
+  
+}
+
+#header{
+    width: 100%;
+    height: 13vh;
+    background-color:white;
+    position : fixed;
+   display: flex;
+   align-items: center;
+   justify-content: space-around;
+
+}
+
+#logo{
+  
+    height: 70%;
+     
+   
+}
+
+.six{
+    color: rgb(3, 3, 114);
+    display: flex;
+
+}
+
+.six:hover{
+    color: rgb(101, 170, 222);
+    
+}
+
+#contact{
+  color: rgb(3, 3, 114);
+  font-weight: lighter;
+}
+
+.icon{
+    
+    padding: 10px;
+    border-radius: 50%;
+}
+
+.icon:hover{
+    background: rgb(101, 170, 222);
+  
+}
+
+
+#login{
+    
+    display: flex;
+  padding: 10px;
+  border-radius: 50px;
+}
+
+#login:hover{
+    background: rgb(101, 170, 222);
+
+}
+
+#try{
+  background-color: rgb(17, 71, 37);
+  padding: 10px 20px;
+  color: white;
+}
+#try:hover{
+    background: rgb(46, 172, 92);
+  
+}
+
+
+
+#fakeheader{
+    width: 100%;
+    height: 13vh;
+    background: white;
+}
+
+
+#page1{
+    width: 100%;
+    height: 87vh;
+    background: rgb(221, 229, 245);
+    
+}
+#strip{
+    width: 100%;
+    height: 8vh;
+    background: rgb(37, 2, 133);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+#contentmasala{
+display: flex;
+
+width : 100%;
+height: 63vh; 
+background: white;
+    
+}
+
+
+#content1{
+    width : 50%;
+    background: white;
+    margin: 10px;
+}
+
+#content1 h1{
+   
+    font-size: xx-large;
+    background: white;
+    color: rgb(3, 3, 114);
+    margin: 30px 20px;
+   
+}  
+#content1 p{
+   
+    font-size: extra-large;
+    background: white;
+    margin: 30px 20px;
+}
+
+.buttons{
+   
+   background:white;
+   display: flex;
+   margin: 30px 20px;
+
+}
+
+.button1 {
+    border: #000 2px solid;
+    background: rgb(35, 124, 154);
+    /* display: flex;
+    align-items: center;
+    justify-content: center; */
+    padding: 20px 20px;
+    color: white;
+    border-radius: 5px;
+    
+}
+
+.button1:hover{
+    background: rgb(3, 31, 52);
+}
+
+.button2 {
+    border: #000 2px solid;
+    color: rgb(35, 124, 154);
+    background:white;
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    margin-left: 10px;
+    border-radius: 5px;
+}
+.button2:hover{
+    background: rgb(92, 176, 215);
+    color: white;
+    border-color: rgb(10, 45, 61);
+}
+
+#content2{
+    width : 50%;    
+    background: white;
+
+}
+#content2 h1{
+    font-size: xx-large;
+    color: rgb(3, 3, 114);
+    margin: 30px 20px;
+}
+#content2 h2{
+    font-size: x-large;
+    color: rgb(3, 3, 114);
+    margin: 30px 20px;
+}
+
+
+#content2 p{
+    font-size: large;
+    background: white;
+    margin: 30px 20px;
+}
+
+
+#heading{
+    font-size: xx-large;
+    width: 100%;
+    height: 16vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgb(3, 3, 114);
+    background: white;
+
+}
+
+
+
+#page2{
+    width: 100%;
+    height: 90vh;
+    background: rgb(230, 192, 117);
+ 
+}
+
+
